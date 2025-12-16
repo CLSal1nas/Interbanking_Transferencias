@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\OneDrive\\Clientes\\Desarrollos\\repos\\ASJ\\Interbanking\\transferencias_V2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7509ED40-4A28-49E4-ACAF-31A00CBADD95}|transferencias.csproj|c:\\users\\pc\\onedrive\\clientes\\desarrollos\\repos\\asj\\interbanking\\transferencias_v2.0\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7509ED40-4A28-49E4-ACAF-31A00CBADD95}|transferencias.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Clientes\\Desarrollos\\repos\\ASJ\\Interbanking\\transferencias_V2.0\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Clientes\\Desarrollos\\repos\\ASJ\\Interbanking\\transferencias_V2.0\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAALgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-12-06T17:39:46.015Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
